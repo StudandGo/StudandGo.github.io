@@ -1,5 +1,5 @@
 /* ==========================================================
-   Uni-Moov — site vitrine
+   StudandGo — site vitrine
    Design system repris de la maquette Figma de l'app
    Mise en page : une colonne centrée, sections pleine largeur,
    grilles qui se replient de 4 → 2 → 1 colonne.
@@ -114,7 +114,7 @@ body::before {
 .nav.scrolled, .nav.open { border-bottom-color: var(--line); }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: var(--nav-h); gap: 16px; }
 .brand { display: flex; align-items: center; flex: none; }
-.brand img { height: 42px; width: auto; }
+.brand img { height: 52px; width: auto; }
 .nav-links { display: flex; gap: 2px; list-style: none; margin: 0; padding: 0; }
 .nav-links a { display: block; padding: 10px 12px; border-radius: 10px; font-weight: 500; color: var(--ink-2); white-space: nowrap; transition: color .15s, background .15s; }
 .nav-links a:hover { color: var(--violet); background: var(--violet-50); }
@@ -454,7 +454,7 @@ footer { border-top: 1px solid var(--line); padding-block: 56px 32px; color: var
 /* Tablette : burger, hero et features empilés */
 @media (max-width: 960px) {
   :root { --nav-h: 64px; }
-  .brand img { height: 38px; }
+  .brand img { height: 46px; }
   .burger { display: grid; }
   /* backdrop-filter piégerait le panneau fixe dans la barre : fond plein sur mobile */
   .nav { background: var(--bg); backdrop-filter: none; -webkit-backdrop-filter: none; }
@@ -518,7 +518,7 @@ footer { border-top: 1px solid var(--line); padding-block: 56px 32px; color: var
 /* Petit mobile */
 @media (max-width: 420px) {
   .lang select { padding: 0 26px 0 30px; font-size: 13px; }
-  .brand img { height: 34px; }
+  .brand img { height: 42px; }
   .phone { width: 270px; border-radius: 40px; }
   .screen { height: 560px; border-radius: 30px; }
   .blob { width: 125%; }
@@ -558,8 +558,3 @@ footer { border-top: 1px solid var(--line); padding-block: 56px 32px; color: var
   .prelaunch-copy { position: static; }
   .forms-frame { height: 700px; }
 }
-
-
-/* Bouton « Tester l'app » du hero */
-.hero-actions .btn-try { background: var(--violet-50); }
-.hero-actions .btn-try:hover { background: var(--violet-100); }
